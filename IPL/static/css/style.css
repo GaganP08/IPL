@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    text-align: center;
+    padding-top: 100px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #1e90ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-size: 20px;
+}
